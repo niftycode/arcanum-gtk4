@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Arcanum
+Comment=Encrypt and decrypt text files on Linux.
+Exec=arcanum
+Icon=icon
+Terminal=false
+Categories=Utility;Security;
+StartupNotify=true
+

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Arcanum"
+version = "0.1.0"
+description = "Encrypt and decrypt text files on Linux."
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [
+    { name = "Bodo Schönfeld", email = "bodo.schoenfeld@niftycode.de" }
+]
+urls = {"Homepage" = "https://github.com/niftycode/arcanum-gtk4"}
+
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Development Status :: 2 - Pre-Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: Implementation :: CPython"
+]
+
+dependencies = []
+
+[project.scripts]
+arcanum = "arcanum.main:main"
+
+[tool.setuptools]
+# zip-safe = false
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,3 @@
+include Arcanum.desktop
+recursive-include assets *.desktop *.png *.svg
+

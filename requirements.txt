@@ -1,0 +1,12 @@
+setuptools
+wheel
+build
+flake8
+black
+mypy
+pytest
+pytest-cov
+PyGObject
+platformdirs
+pycairo
+pycryptodome
