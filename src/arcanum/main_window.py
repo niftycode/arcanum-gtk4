@@ -140,7 +140,7 @@ class MainWindow(Gtk.ApplicationWindow):
                 data = f.read()
             key = self.get_key()
             iv = get_random_bytes(16)
-            cipher = AES.new(key, AES.MODE_CFB, iv=iv)  # type: ignore
+            cipher = AES.new(key, AES.MODE_CFB, IV=iv)  # type: ignore
             encrypted_data = iv + cipher.encrypt(data)
 
             # Append `.enc` so you can identify encrypted files
@@ -159,7 +159,7 @@ class MainWindow(Gtk.ApplicationWindow):
                 encrypted_data = f.read()
             key = self.get_key()
             iv = encrypted_data[:16]
-            cipher = AES.new(key, AES.MODE_CFB, iv=iv)  # type: ignore
+            cipher = AES.new(key, AES.MODE_CFB, IV=iv)  # type: ignore
             decrypted_data = cipher.decrypt(encrypted_data[16:])
 
             # Remove `.enc` extension to get the original filename
